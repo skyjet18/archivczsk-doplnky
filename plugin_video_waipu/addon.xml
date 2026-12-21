@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.waipu" name="Waipu" version="1.0">
+	<requires>
+		<import addon="enigma2.archivczsk" version="4.0.0"/>
+		<import addon="tools.archivczsk" version="3.34" />
+		<import addon="tools.cenc" version="1.14" />
+	</requires>
+	<extension point="archivczsk.addon.video" preload="yes"/>
+	<extension point="archivczsk.addon.metadata">
+		<description>Addon for playing series, movies and other content from Waipu service</description>
+		<description lang="cs">Doplněk pro přehrávání seriálů, filmů a pořadů ze služby Waipu.</description>
+		<description lang="sk">Doplnok pre prehrávanie seriálov, filmov a iných programov zo služby Waipu</description>
+	</extension>
+</addon>
